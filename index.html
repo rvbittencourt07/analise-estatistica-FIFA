@@ -190,6 +190,185 @@ h1.slide-title .accent{color:var(--gold-bright);}
 .slide-index{
   font-family:'Space Mono',monospace; font-size:13px; color:var(--gold); margin-bottom:8px; letter-spacing:.1em;
 }
+
+/* ---------- MOBILE RESPONSIVENESS ---------- */
+@media (max-width: 768px) {
+  /* Allow slides to scroll vertically when content overflows on small screens */
+  body { overflow: hidden; }
+
+  .slide {
+    padding: 52px 5vw 90px;
+    justify-content: flex-start;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Slide title smaller on mobile */
+  h1.slide-title {
+    font-size: clamp(26px, 7vw, 42px);
+    max-width: 100%;
+  }
+
+  .slide-sub {
+    font-size: 14px;
+    max-width: 100%;
+  }
+
+  .eyebrow {
+    font-size: 10px;
+    margin-bottom: 10px;
+  }
+
+  .insight {
+    font-size: 13px;
+    max-width: 100%;
+  }
+
+  /* All grids collapse to single column on mobile */
+  .stat-grid {
+    grid-template-columns: 1fr !important;
+    gap: 12px;
+    margin-top: 16px;
+  }
+
+  /* For grids that have 2 items (condicional/bayes), allow 2 columns */
+  .stat-grid[style*="repeat(2"] {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Split layouts stack vertically */
+  .split {
+    grid-template-columns: 1fr !important;
+    gap: 20px;
+    margin-top: 16px !important;
+  }
+
+  /* Smaller stat card values */
+  .stat-card .value {
+    font-size: clamp(22px, 6vw, 34px) !important;
+  }
+
+  .stat-card {
+    padding: 14px 16px;
+  }
+
+  /* Content max full width */
+  .content-max {
+    width: 100%;
+  }
+
+  /* Dot nav hidden on mobile — too small to tap accurately */
+  .dot-nav {
+    display: none;
+  }
+
+  /* Make match clock smaller and tuck to top */
+  .match-clock {
+    top: 10px;
+    right: 12px;
+    font-size: 10px;
+    gap: 6px;
+  }
+
+  /* Brand tag smaller and lower */
+  .brand-tag {
+    bottom: 60px;
+    left: 12px;
+    font-size: 9px;
+  }
+
+  /* Bigger, easier to tap nav arrows */
+  .nav-arrows {
+    bottom: 14px;
+    right: 12px;
+    gap: 8px;
+  }
+
+  .nav-arrows button {
+    width: 44px;
+    height: 44px;
+    font-size: 18px;
+    border-radius: 50%;
+  }
+
+  /* Swipe hint text */
+  .brand-tag::after {
+    content: " · deslize para navegar";
+    opacity: 0.5;
+  }
+
+  /* Intro slide fixes */
+  .slide > .content-max > div[style*="flex"] {
+    flex-wrap: wrap;
+    gap: 8px !important;
+    margin-top: 20px !important;
+  }
+
+  /* Capa slide extra padding for authors text */
+  .slide > .content-max > p[style*="Space Mono"] {
+    font-size: 10px !important;
+    margin-top: 24px !important;
+    word-break: break-word;
+  }
+
+  /* Bayes cards stack well */
+  .split .stat-card {
+    padding: 20px !important;
+  }
+
+  /* Figures (chart images) full width */
+  .fig {
+    padding: 6px;
+  }
+
+  .fig img {
+    border-radius: 4px;
+  }
+
+  /* Figure caption smaller */
+  .fig-cap {
+    font-size: 10px;
+  }
+
+  /* Slide index smaller */
+  .slide-index {
+    font-size: 11px;
+  }
+
+  /* Eyebrow line shorter */
+  .eyebrow::before {
+    width: 16px;
+  }
+}
+
+/* Landscape phones */
+@media (max-width: 768px) and (orientation: landscape) {
+  .slide {
+    padding-top: 44px;
+    padding-bottom: 80px;
+  }
+
+  h1.slide-title {
+    font-size: clamp(20px, 5vw, 32px);
+    margin-bottom: 6px;
+  }
+
+  .slide-sub {
+    font-size: 12px;
+    margin-top: 6px;
+  }
+
+  .stat-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+/* Medium tablets — allow 2-column grids for 4+ column grids */
+@media (min-width: 600px) and (max-width: 768px) {
+  .stat-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
 </style>
 </head>
 <body>

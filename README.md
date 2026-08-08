@@ -8,7 +8,7 @@
 
 Este projeto consiste em uma **apresentação de slides interativa**, desenvolvida inteiramente em HTML puro (sem frameworks), que realiza um raio-x estatístico de **17.898 jogadores** de futebol ao estilo das cartas do **FIFA Ultimate Team**.
 
-A proposta é aplicar conceitos de probabilidade e estatística de forma visual e narrativa, usando dados reais da Premier League/FIFA, entregando os resultados em um formato elegante de *slide deck* navegável diretamente no navegador.
+A proposta é aplicar conceitos de probabilidade e estatística de forma visual e narrativa, usando dados reais da Premier League/FIFA, entregando os resultados em um formato elegante de *slide deck* navegável diretamente no navegador — **compatível com desktop e dispositivos móveis**.
 
 ---
 
@@ -77,7 +77,7 @@ A apresentação é dividida em **14 slides** que cobrem os seguintes tópicos:
 | Tecnologia | Uso |
 |---|---|
 | **HTML5** | Estrutura de toda a aplicação (single-file) |
-| **CSS3** | Estilização com variáveis CSS, gradientes, animações e responsividade |
+| **CSS3** | Estilização com variáveis CSS, gradientes, animações e responsividade mobile/desktop |
 | **JavaScript (Vanilla)** | Navegação entre slides, barra de progresso, controle por teclado |
 | **Google Fonts** | Fontes `Anton`, `Space Mono` e `Manrope` |
 
@@ -109,11 +109,24 @@ Não requer instalação ou servidor. Basta:
 
 ## ⌨️ Navegação
 
+### 🖥️ Desktop
+
 | Ação | Controle |
 |---|---|
-| Próximo slide | `↓` / Botão `↓` na tela |
-| Slide anterior | `↑` / Botão `↑` na tela |
+| Próximo slide | `↓` / `→` / `Page Down` / `Espaço` / Botão `↓` na tela |
+| Slide anterior | `↑` / `←` / `Page Up` / Botão `↑` na tela |
 | Ir para slide específico | Clique nos **dots** na lateral direita |
+| Primeiro slide | `Home` |
+| Último slide | `End` |
+| Navegar com scroll | Role o mouse (wheel) |
+
+### 📱 Mobile / Tablet
+
+| Ação | Controle |
+|---|---|
+| Próximo slide | Deslize o dedo **para cima** (swipe up) |
+| Slide anterior | Deslize o dedo **para baixo** (swipe down) |
+| Próximo / Anterior | Botões `↑` e `↓` no canto inferior direito |
 
 ---
 
@@ -125,6 +138,17 @@ dataset final fifa/
 ├── README.md           # Este arquivo
 └── (gráficos e imagens embutidos em base64 dentro do HTML)
 ```
+
+---
+
+## 📱 Compatibilidade
+
+| Plataforma | Suporte |
+|---|---|
+| 🖥️ Desktop (Chrome, Firefox, Edge, Safari) | ✅ Completo |
+| 📱 Mobile (Android / iOS) | ✅ Responsivo — layout adaptado para telas pequenas |
+| 🔄 Orientação | Retrato e paisagem |
+| 🌐 Conexão | Funciona **100% offline** (sem dependências externas) |
 
 ---
 
