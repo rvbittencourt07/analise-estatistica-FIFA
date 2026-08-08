@@ -89,9 +89,10 @@ A apresentação é dividida em **14 slides** que cobrem os seguintes tópicos:
 
 A apresentação foi inspirada no visual do **FIFA Ultimate Team**, com:
 
+- **Logo SVG** exclusiva com o número e nome do **Grupo 04** em destaque na capa, desenhada no estilo de carta FIFA
 - Paleta de cores escura (**deep green** `#081C13`) com detalhes em **ouro** (`#E8B94D`) e **verde gramado** (`#4ADE80`)
 - Grid de fundo estilo campo de futebol
-- Cards no estilo de cartas FIFA
+- Cards no estilo de cartas FIFA com silhueta de jogador em arte vetorial original
 - Tipografia display (`Anton`) para os números e títulos de impacto
 - Animações suaves de transição entre slides
 
@@ -120,9 +121,9 @@ Não requer instalação ou servidor. Basta:
 
 ```
 dataset final fifa/
-├── index.html          # Arquivo principal — toda a aplicação
+├── index.html          # Arquivo principal — toda a aplicação (inclui logo SVG do Grupo 04)
 ├── README.md           # Este arquivo
-└── (imagens embutidas em base64 dentro do HTML)
+└── (gráficos e imagens embutidos em base64 dentro do HTML)
 ```
 
 ---
