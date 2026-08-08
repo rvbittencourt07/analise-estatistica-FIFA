@@ -135,6 +135,7 @@ Não requer instalação ou servidor. Basta:
 ```
 dataset final fifa/
 ├── index.html          # Arquivo principal — toda a aplicação (inclui logo SVG do Grupo 04)
+├── dataset.ipynb       # Notebook Jupyter com o dataset e análises exploratórias
 ├── README.md           # Este arquivo
 └── (gráficos e imagens embutidos em base64 dentro do HTML)
 ```
@@ -149,6 +150,19 @@ dataset final fifa/
 | 📱 Mobile (Android / iOS) | ✅ Responsivo — layout adaptado para telas pequenas |
 | 🔄 Orientação | Retrato e paisagem |
 | 🌐 Conexão | Funciona **100% offline** (sem dependências externas) |
+
+---
+
+## 📓 Notebook de Análise
+
+O arquivo [`dataset.ipynb`](./dataset.ipynb) contém o dataset utilizado como base para toda a análise estatística do projeto. Nele estão presentes:
+
+- **Dados brutos** dos jogadores extraídos do Kaggle (`data-liga-premiere / fifa_players.csv`)
+- **Limpeza e tratamento** dos dados (remoção de duplicatas, padronização de atributos)
+- **Análise exploratória** das variáveis físicas, técnicas e demográficas dos 17.898 jogadores
+- **Cálculos estatísticos** que fundamentam os slides da apresentação
+
+> 💡 Para executar o notebook, é necessário ter o **Python 3** e o **Jupyter Notebook** (ou JupyterLab) instalados.
 
 ---
 
